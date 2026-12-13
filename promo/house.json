@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "seirei-2026-12",
+      "platforms": ["ios"],
+      "start": "2026-12-13T00:00:00+09:00",
+      "title": {
+        "ja": "新作ゲーム「精霊の夜」",
+        "en": "New game: Seirei no Yoru"
+      },
+      "line": {
+        "ja": "放置で進む、精霊と歩く夜道のローグライク",
+        "en": "An idle roguelike with spirits (Japanese only)"
+      },
+      "icon": "https://yousaku2222-cmd.github.io/promo/seirei_icon.png",
+      "image": "https://yousaku2222-cmd.github.io/promo/seirei_card.jpg",
+      "url": "https://apps.apple.com/jp/app/id6843522795",
+      "buttonLabel": {
+        "ja": "App Store で見る",
+        "en": "View on the App Store"
+      }
+    }
+  ]
+}
