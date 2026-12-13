@@ -1,11 +1,55 @@
 {
   "notices": [
     {
+      "id": "2026-12-05-released-1.1.7-ios",
+      "date": "2026-12-05",
+      "start": "2026-12-05T00:00:00+09:00",
+      "end": "2027-01-05T00:00:00+09:00",
+      "platforms": [
+        "ios"
+      ],
+      "minVersion": "1.1.7",
+      "title": {
+        "ja": "アップデートしました（ver 1.1.7）",
+        "en": "Updated to ver 1.1.7"
+      },
+      "body": {
+        "ja": "広告がなくなりました。広告の許可の確認や、トラッキングの許可の画面も出なくなりました。\n・ショップで、1日1回「今日の文」90文を受け取れます\n・対局のあとの文2倍は、無料で1日3回までできます\n・百鬼行脚の週替わりは、1日に無料2回と文1回（100文）で挑めます\n・百鬼行脚の復活は、1回目が無料です\nこれまでの文や記録は、そのまま引き継がれます。",
+        "en": "Ads are gone, and the tracking permission prompt no longer appears.\n- Shop: Claim Today's 90 Mon once a day.\n- After a match, double your Mon for free up to 3 times a day.\n- Weekly Hyakki: each day you can try 2 times for free and once more for 100 Mon.\n- Hyakki Angya: your first revive is free.\nYour Mon and progress carry over."
+      },
+      "popup": false
+    },
+    {
+      "id": "2026-12-05-update-1.1.7-ios",
+      "date": "2026-12-05",
+      "start": "2026-12-05T00:00:00+09:00",
+      "end": "2027-01-05T00:00:00+09:00",
+      "platforms": [
+        "ios"
+      ],
+      "maxVersion": "1.1.6",
+      "title": {
+        "ja": "新しい版（ver 1.1.7）が出ました",
+        "en": "Ver 1.1.7 is out"
+      },
+      "body": {
+        "ja": "この版から広告が出なくなり、トラッキングの許可の確認もなくなりました。広告で受け取っていた文は、無料でもらえるようになりました。App Store からアップデートしてください。",
+        "en": "Ads are gone in this version, and the tracking permission prompt is removed. Rewards that used to need an ad are now free. Please update from the App Store."
+      },
+      "url": "https://apps.apple.com/jp/app/id6817762455",
+      "urlLabel": {
+        "ja": "アップデートする",
+        "en": "Update"
+      },
+      "popup": true
+    },
+    {
       "id": "2026-11-13-released-1.1.6",
       "date": "2026-11-13",
       "start": "2026-11-13T00:00:00+09:00",
       "end": "2026-12-13T00:00:00+09:00",
       "minVersion": "1.1.6",
+      "maxVersion": "1.1.6",
       "title": {
         "ja": "アップデートしました（ver 1.1.6）",
         "en": "Updated to ver 1.1.6"
@@ -19,7 +63,7 @@
       "id": "2026-11-13-update-1.1.6-ios",
       "date": "2026-11-13",
       "start": "2026-11-13T00:00:00+09:00",
-      "end": "2026-12-13T00:00:00+09:00",
+      "end": "2026-12-05T00:00:00+09:00",
       "platforms": [
         "ios"
       ],

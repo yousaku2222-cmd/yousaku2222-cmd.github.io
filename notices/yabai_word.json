@@ -1,11 +1,55 @@
 {
   "notices": [
     {
+      "id": "2026-12-04-released-1.1.5-ios",
+      "date": "2026-12-04",
+      "start": "2026-12-04T00:00:00+09:00",
+      "end": "2027-01-05T00:00:00+09:00",
+      "platforms": [
+        "ios"
+      ],
+      "minVersion": "1.1.5",
+      "title": {
+        "en": "Version 1.1.5 is here",
+        "ja": "バージョン1.1.5を公開しました"
+      },
+      "body": {
+        "en": "Ads are gone. Banner ads no longer appear, and the tracking permission prompt and the ad consent screen at launch are removed. The \"Ad privacy options\" row in Settings is removed too.\nThe startup flow is shorter.\nPremium is unchanged. Only the \"No ads\" line is removed from the list of benefits.",
+        "ja": "広告をなくしました。バナー広告は表示されません。起動時のトラッキングの許可の確認と、広告の同意の画面もなくなりました。設定の「広告のプライバシー設定」の項目も消しました。\n起動の流れが短くなりました。\nプレミアムの内容は変わりません。特典の一覧から「広告なし」の行だけを消しました。"
+      },
+      "popup": false
+    },
+    {
+      "id": "2026-12-04-update-1.1.5-ios",
+      "date": "2026-12-04",
+      "start": "2026-12-04T00:00:00+09:00",
+      "end": "2027-01-05T00:00:00+09:00",
+      "platforms": [
+        "ios"
+      ],
+      "maxVersion": "1.1.4",
+      "title": {
+        "en": "A new version (1.1.5) is out",
+        "ja": "新しい版（1.1.5）が出ました"
+      },
+      "body": {
+        "en": "Ads are gone in this version, and the tracking permission prompt is removed. Please update from the App Store.",
+        "ja": "この版から広告が出なくなり、トラッキングの許可の確認もなくなりました。App Store からアップデートしてください。"
+      },
+      "url": "https://apps.apple.com/jp/app/id6811827247",
+      "urlLabel": {
+        "en": "Update",
+        "ja": "アップデートする"
+      },
+      "popup": true
+    },
+    {
       "id": "2026-11-13-released-1.1.4",
       "date": "2026-11-13",
       "start": "2026-11-13T00:00:00+09:00",
       "end": "2026-12-13T00:00:00+09:00",
       "minVersion": "1.1.4",
+      "maxVersion": "1.1.4",
       "title": {
         "en": "Version 1.1.4 is here",
         "ja": "バージョン1.1.4を公開しました"
@@ -20,7 +64,7 @@
       "id": "2026-11-13-update-1.1.4-ios",
       "date": "2026-11-13",
       "start": "2026-11-13T00:00:00+09:00",
-      "end": "2026-12-13T00:00:00+09:00",
+      "end": "2026-12-05T00:00:00+09:00",
       "platforms": [
         "ios"
       ],
@@ -73,6 +117,7 @@
         "ios"
       ],
       "minVersion": "1.1.3",
+      "maxVersion": "1.1.3",
       "title": {
         "en": "Version 1.1.3 is here",
         "ja": "バージョン1.1.3を公開しました"
@@ -116,6 +161,7 @@
         "android"
       ],
       "minVersion": "1.1.3",
+      "maxVersion": "1.1.3",
       "title": {
         "en": "Version 1.1.3 is here",
         "ja": "バージョン1.1.3を公開しました"

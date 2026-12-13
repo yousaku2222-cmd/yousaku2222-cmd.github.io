@@ -1,6 +1,48 @@
 {
   "notices": [
     {
+      "id": "2026-12-07-released-1.2.2-ios",
+      "date": "2026-12-07",
+      "start": "2026-12-07T00:00:00+09:00",
+      "end": "2027-01-07T00:00:00+09:00",
+      "platforms": [
+        "ios"
+      ],
+      "minVersion": "1.2.2",
+      "popup": false,
+      "title": {
+        "ja": "アップデートしました（ver 1.2.2）",
+        "en": "Anniv 1.2.2 is here"
+      },
+      "body": {
+        "ja": "ver 1.2.2 を公開しました。\n\n【広告がなくなりました】\n・広告が出なくなりました。広告の許可の画面（トラッキングの確認）も出ません\n・記念日は、11件目からも広告なしで保存できます\n・追加の色、鍵付きのアイコン、グループの追加も、広告なしで使えます\n・着せ替えの1日お試しも、広告を見ずにできます\n\n【「広告を除去」を購入した方へ】\n・有料の着せ替えをすべて使えるようになりました（「購入を復元」でも開きます）\n・「広告を除去」は、新しくは販売しません",
+        "en": "Anniv 1.2.2 is here.\n\n[No more ads]\n- Ads are gone, and the tracking permission prompt no longer appears.\n- You can save the 11th date and beyond without ads.\n- Extra colors, locked icons and adding groups are now free to use.\n- You can try a theme for a day without watching a video ad.\n\n[If you bought Remove Ads]\n- Every paid theme is now unlocked for you (Restore Purchases also unlocks them).\n- Remove Ads is no longer sold."
+      }
+    },
+    {
+      "id": "2026-12-07-update-1.2.2-ios",
+      "date": "2026-12-07",
+      "start": "2026-12-07T00:00:00+09:00",
+      "end": "2027-01-07T00:00:00+09:00",
+      "platforms": [
+        "ios"
+      ],
+      "maxVersion": "1.2.1",
+      "title": {
+        "ja": "新しい版（ver 1.2.2）が出ました",
+        "en": "A new version (ver 1.2.2) is out"
+      },
+      "body": {
+        "ja": "この版から広告が出なくなりました。記念日の登録数、追加の色、鍵付きのアイコン、グループの追加は、広告なしで使えます。「広告を除去」を購入した方は、有料の着せ替えがすべて使えます。App Store からアップデートしてください。",
+        "en": "Ads are gone in this version. Saving dates, extra colors, locked icons and adding groups no longer need an ad. If you bought Remove Ads, every paid theme is yours. Please update from the App Store."
+      },
+      "url": "https://apps.apple.com/jp/app/id6807027335",
+      "urlLabel": {
+        "ja": "アップデートする",
+        "en": "Update"
+      }
+    },
+    {
       "id": "2026-11-13-released-1.2.1-android",
       "date": "2026-11-13",
       "start": "2026-11-13T00:00:00+09:00",
@@ -51,6 +93,7 @@
         "ios"
       ],
       "minVersion": "1.2.1",
+      "maxVersion": "1.2.1",
       "popup": false,
       "title": {
         "ja": "アップデートしました（ver 1.2.1）",
@@ -65,7 +108,7 @@
       "id": "2026-11-12-update-1.2.1-ios",
       "date": "2026-11-12",
       "start": "2026-11-12T00:00:00+09:00",
-      "end": "2026-12-12T00:00:00+09:00",
+      "end": "2026-12-07T00:00:00+09:00",
       "platforms": [
         "ios"
       ],
