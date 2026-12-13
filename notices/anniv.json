@@ -1,6 +1,29 @@
 {
   "notices": [
     {
+      "id": "2026-12-13-promo-seirei",
+      "date": "2026-12-13",
+      "title": {
+        "ja": "新作ゲーム「精霊の夜」",
+        "en": "New game: Seirei no Yoru"
+      },
+      "body": {
+        "ja": "同じ作者の新作ゲーム「精霊の夜」を公開しました。夜の道を、主人公と3体の精霊が自動で進む放置ローグライクです。広告なし、無料で遊べます（アプリ内課金あり）。iPhoneのみ・日本語のみです。",
+        "en": "A new game by the same developer, \"Seirei no Yoru\", is out. A hero and three spirits walk a night road on their own (idle roguelike). No ads, free to play with in-app purchases. iPhone only. (Japanese only)"
+      },
+      "start": "2026-12-13T00:00:00+09:00",
+      "end": "2026-12-27T00:00:00+09:00",
+      "platforms": [
+        "ios"
+      ],
+      "url": "https://apps.apple.com/jp/app/id6843522795",
+      "urlLabel": {
+        "ja": "App Store で見る",
+        "en": "View on the App Store"
+      },
+      "popup": true
+    },
+    {
       "id": "2026-12-07-released-1.2.2-ios",
       "date": "2026-12-07",
       "start": "2026-12-07T00:00:00+09:00",
